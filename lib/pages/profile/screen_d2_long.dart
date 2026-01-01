@@ -1,0 +1,92 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
+class ScreenD2_Long extends StatelessWidget {
+  const ScreenD2_Long({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.orange.shade100,
+      appBar: AppBar(
+        title: const Text('D2 - Proceso Largo'),
+        backgroundColor: Colors.orange.shade300,
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(
+              Icons.security,
+              size: 80,
+              color: Colors.orange.shade700,
+            ),
+            const SizedBox(height: 20),
+            Text(
+              'PROCESO LARGO',
+              style: Theme.of(context).textTheme.headlineLarge?.copyWith(
+                    fontWeight: FontWeight.bold,
+                    color: Colors.orange.shade800,
+                  ),
+            ),
+            const SizedBox(height: 20),
+            Text(
+              'Pantalla D2 (Rama Larga)',
+              style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                    fontWeight: FontWeight.bold,
+                    color: Colors.orange.shade700,
+                  ),
+            ),
+            const SizedBox(height: 20),
+            Text(
+              'Ruta: /d1/long_start',
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                    color: Colors.orange.shade600,
+                  ),
+            ),
+            const SizedBox(height: 30),
+            Container(
+              padding: const EdgeInsets.all(16),
+              margin: const EdgeInsets.symmetric(horizontal: 20),
+              decoration: BoxDecoration(
+                color: Colors.orange.shade50,
+                border: Border.all(color: Colors.orange.shade300),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Column(
+                children: [
+                  Icon(
+                    Icons.info,
+                    color: Colors.orange.shade700,
+                    size: 30,
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Este proceso incluirá validación de seguridad',
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                          color: Colors.orange.shade700,
+                          fontWeight: FontWeight.w500,
+                        ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 40),
+            ElevatedButton.icon(
+              onPressed: () => context.go('/d1/long_start/step3'),
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.orange.shade400,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
+                minimumSize: const Size(180, 50),
+              ),
+              icon: const Icon(Icons.arrow_forward),
+              label: const Text('Siguiente'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
