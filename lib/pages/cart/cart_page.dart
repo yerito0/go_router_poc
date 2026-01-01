@@ -113,7 +113,7 @@ class CartPage extends StatelessWidget {
 
                   // Botón para navegar a PDP desde carrito
                   ElevatedButton(
-                    onPressed: () => PdpRoute.openFromCart(context, sku: 'sample-product-123'),
+                    onPressed: () => PdpRoute.open(context, sku: 'sample-product-123', usePush: true),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Colors.orange.shade500,
                       foregroundColor: Colors.white,

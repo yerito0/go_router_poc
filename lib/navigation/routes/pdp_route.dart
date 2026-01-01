@@ -22,14 +22,14 @@ class PdpRoute extends GoRoute {
 
   static String get route => 'pdp';
 
-  static Future<void> open(BuildContext context, {required String sku}) async {
-    final currentPath = GoRouterState.of(context).uri.path;
-    return context.go('$currentPath/pdp/$sku');
-  }
-
-  // Método específico para navegar desde carrito
-  static Future<void> openFromCart(BuildContext context, {required String sku}) async {
-    return context.go('/cart/pdp/$sku');
+  static Future<void> open(BuildContext context, {required String sku, bool usePush = false}) async {
+    if (usePush) {
+      final currentPath = GoRouterState.of(context).uri.path;
+       context.push('$currentPath/pdp/$sku');
+    } else {
+      final currentPath = GoRouterState.of(context).uri.path;
+      context.go('$currentPath/pdp/$sku');
+    }
   }
 
 }
