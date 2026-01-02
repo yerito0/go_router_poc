@@ -15,7 +15,7 @@ class ProcessStartRoute extends GoRoute {
           pageBuilder: (context, state) {
             return MaterialPage(
               name: name ?? (isLongProcess ? 'ProcessStartLong' : 'ProcessStartShort'),
-              child: isLongProcess ? const ScreenD2_Long() : const ScreenD2_Short(),
+              child: isLongProcess ? const ScreenD2Long() : const ScreenD2Short(),
             );
           },
         );

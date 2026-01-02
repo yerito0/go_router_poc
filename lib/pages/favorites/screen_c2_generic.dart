@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-class ScreenC2_Generic extends StatelessWidget {
-  const ScreenC2_Generic({super.key});
+class ScreenC2Generic extends StatelessWidget {
+  const ScreenC2Generic({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -67,14 +67,14 @@ class ScreenC2_Generic extends StatelessWidget {
               'Estás en el flujo: $flowId',
               style: Theme.of(context).textTheme.titleLarge?.copyWith(
                     fontWeight: FontWeight.bold,
-                    color: primaryColor.withOpacity(0.8),
+                    color: primaryColor.withValues(alpha:0.8),
                   ),
             ),
             const SizedBox(height: 20),
             Text(
               'Ruta: $currentLocation',
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    color: primaryColor.withOpacity(0.7),
+                    color: primaryColor.withValues(alpha:0.7),
                   ),
             ),
             const SizedBox(height: 30),
@@ -84,8 +84,8 @@ class ScreenC2_Generic extends StatelessWidget {
               padding: const EdgeInsets.all(16),
               margin: const EdgeInsets.symmetric(horizontal: 20),
               decoration: BoxDecoration(
-                color: backgroundColor.withOpacity(0.3),
-                border: Border.all(color: primaryColor.withOpacity(0.3)),
+                color: backgroundColor.withValues(alpha:0.3),
+                border: Border.all(color: primaryColor.withValues(alpha:0.3)),
                 borderRadius: BorderRadius.circular(8),
               ),
               child: Column(
@@ -102,7 +102,7 @@ class ScreenC2_Generic extends StatelessWidget {
                     'flowId = "$flowId"',
                     style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                           fontFamily: 'monospace',
-                          color: primaryColor.withOpacity(0.8),
+                          color: primaryColor.withValues(alpha:0.8),
                           fontWeight: FontWeight.bold,
                         ),
                   ),

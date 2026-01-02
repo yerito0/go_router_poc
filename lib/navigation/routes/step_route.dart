@@ -15,7 +15,7 @@ class StepRoute extends GoRoute {
           pageBuilder: (context, state) {
             return MaterialPage(
               name: name ?? (isLongProcess ? 'StepLong' : 'StepShort'),
-              child: isLongProcess ? const ScreenD3_Long() : const ScreenD3_Short(),
+              child: isLongProcess ? const ScreenD3Long() : const ScreenD3Short(),
             );
           },
         );

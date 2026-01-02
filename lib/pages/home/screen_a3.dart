@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 import '../../navigation/routes/pdp_route.dart';
 
 class ScreenA3 extends StatelessWidget {

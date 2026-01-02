@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-class ScreenD2_Short extends StatelessWidget {
-  const ScreenD2_Short({super.key});
+class ScreenD2Short extends StatelessWidget {
+  const ScreenD2Short({super.key});
 
   @override
   Widget build(BuildContext context) {

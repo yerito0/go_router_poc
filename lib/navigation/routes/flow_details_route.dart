@@ -11,7 +11,7 @@ class FlowDetailsRoute extends GoRoute {
           pageBuilder: (context, state) {
             return MaterialPage(
               name: name ?? 'FlowDetails',
-              child: const ScreenC3_Generic(),
+              child: const ScreenC3Generic(),
             );
           },
         );

@@ -11,7 +11,7 @@ class FlowStepRoute extends GoRoute {
           pageBuilder: (context, state) {
             return MaterialPage(
               name: name ?? 'FlowStep',
-              child: const ScreenC2_Generic(),
+              child: const ScreenC2Generic(),
             );
           },
         );
