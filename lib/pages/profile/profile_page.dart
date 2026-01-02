@@ -25,7 +25,7 @@ class ProfilePage extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'Ruta: /d1',
+              'Ruta: /profile',
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
                     color: Colors.purple.shade700,
                   ),
@@ -42,7 +42,7 @@ class ProfilePage extends StatelessWidget {
 
             // Botón Proceso Largo
             ElevatedButton.icon(
-              onPressed: () => context.go('/d1/long_start'),
+              onPressed: () => context.go('/profile/long_start'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.orange.shade400,
                 foregroundColor: Colors.white,
@@ -61,7 +61,7 @@ class ProfilePage extends StatelessWidget {
 
             // Botón Proceso Corto
             ElevatedButton.icon(
-              onPressed: () => context.go('/d1/short_start'),
+              onPressed: () => context.go('/profile/short_start'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.green.shade400,
                 foregroundColor: Colors.white,

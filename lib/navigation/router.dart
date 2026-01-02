@@ -5,7 +5,7 @@ import 'routes/categories_route.dart';
 import 'routes/plp_route.dart';
 import 'routes/pdp_route.dart';
 import 'routes/explore_route.dart';
-import 'routes/dynamic_flow_route.dart';
+import 'routes/favorites_route.dart';
 import 'routes/flow_step_route.dart';
 import 'routes/flow_details_route.dart';
 import 'routes/flow_summary_route.dart';
@@ -24,6 +24,7 @@ final appRouter = GoRouter(
       builder: (context, state, navigationShell) {
         return AppLayout(navigationShell: navigationShell);
       },
+      
       branches: [
         // BRANCH A: E-commerce Flow (Home → Categories → PLP → PDP)
         StatefulShellBranch(
@@ -59,11 +60,11 @@ final appRouter = GoRouter(
             ),
           ],
         ),
-        // BRANCH C: Dynamic Flow con parámetros
+        // BRANCH C: Favorites - Dynamic Flow con parámetros
         StatefulShellBranch(
           routes: [
-            DynamicFlowRoute(
-              name: 'DynamicFlow',
+            FavoritesRoute(
+              name: 'Favorites',
               routes: [
                 FlowStepRoute(
                   name: 'FlowStep',

@@ -90,16 +90,37 @@ class ScreenA4 extends StatelessWidget {
                 const SizedBox(height: 16),
               ],
 
-              // BOTÓN 3: Ir al Home
-              ElevatedButton(
-                onPressed: () => HomeRoute.open(context),
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.purple.shade600,
-                  foregroundColor: Colors.white,
-                  padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
+              // BOTÓN 3: Ir al Home (solo si no viene desde carrito)
+              if (!isFromCart) ...[
+                ElevatedButton(
+                  onPressed: () => HomeRoute.open(context),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.purple.shade600,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
+                  ),
+                  child: const Text('🏠 Ir a Home'),
                 ),
-                child: const Text('🏠 Ir a Home'),
-              ),
+                const SizedBox(height: 16),
+              ],
+
+              // BOTÓN ESPECÍFICO: Volver al AppLayout (solo si viene desde carrito)
+              if (isFromCart) ...[
+                ElevatedButton(
+                  onPressed: () {
+                    // Usar popUntil para hacer pop hasta llegar al AppLayout (StatefulShellRoute)
+                    // Esto debería conservar exactamente el estado donde estaba
+                    Navigator.of(context).popUntil((route) => route.isFirst);
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.green.shade600,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
+                  ),
+                  child: const Text('🏠 Volver al AppLayout'),
+                ),
+                const SizedBox(height: 16),
+              ],
 
               // BOTÓN ADICIONAL: Ir a Carrito si no viene desde carrito
               if (!isFromCart) ...[

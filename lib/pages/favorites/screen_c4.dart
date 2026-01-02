@@ -112,7 +112,7 @@ class ScreenC4 extends StatelessWidget {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    'Navegación: C1 → C2 → C3 → C4',
+                    'Navegación: Favorites → FlowStep → Details → Summary',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                           color: Colors.grey.shade600,
                           fontStyle: FontStyle.italic,
@@ -125,7 +125,7 @@ class ScreenC4 extends StatelessWidget {
             const SizedBox(height: 40),
 
             ElevatedButton.icon(
-              onPressed: () => context.go('/c1'),
+              onPressed: () => context.go('/favorites'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.grey.shade600,
                 foregroundColor: Colors.white,

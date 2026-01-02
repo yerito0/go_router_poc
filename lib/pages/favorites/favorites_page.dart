@@ -25,7 +25,7 @@ class FavoritesPage extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'Ruta: /c1',
+              'Ruta: /favorites',
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
                     color: Colors.grey.shade700,
                   ),
@@ -42,7 +42,7 @@ class FavoritesPage extends StatelessWidget {
 
             // Botón Flujo Rojo
             ElevatedButton.icon(
-              onPressed: () => context.go('/c1/red'),
+              onPressed: () => context.go('/favorites/red'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.red.shade400,
                 foregroundColor: Colors.white,
@@ -60,7 +60,7 @@ class FavoritesPage extends StatelessWidget {
 
             // Botón Flujo Azul
             ElevatedButton.icon(
-              onPressed: () => context.go('/c1/blue'),
+              onPressed: () => context.go('/favorites/blue'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.blue.shade400,
                 foregroundColor: Colors.white,

@@ -191,7 +191,7 @@ class ScreenD5 extends StatelessWidget {
             const SizedBox(height: 40),
 
             ElevatedButton.icon(
-              onPressed: () => context.go('/d1'),
+              onPressed: () => context.go('/profile'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.teal.shade600,
                 foregroundColor: Colors.white,

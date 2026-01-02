@@ -39,7 +39,7 @@ class ScreenD2_Short extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'Ruta: /d1/short_start',
+              'Ruta: /profile/short_start',
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
                     color: Colors.green.shade600,
                   ),
@@ -74,7 +74,7 @@ class ScreenD2_Short extends StatelessWidget {
             ),
             const SizedBox(height: 40),
             ElevatedButton.icon(
-              onPressed: () => context.go('/d1/short_start/step3'),
+              onPressed: () => context.go('/profile/short_start/step3'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.green.shade400,
                 foregroundColor: Colors.white,

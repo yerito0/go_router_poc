@@ -40,7 +40,7 @@ class ScreenD4 extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'Ruta: /d1/long_start/step3/validation',
+              'Ruta: /profile/long_start/step3/validation',
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
                     color: Colors.red.shade600,
                   ),
@@ -96,7 +96,7 @@ class ScreenD4 extends StatelessWidget {
             const SizedBox(height: 40),
 
             ElevatedButton.icon(
-              onPressed: () => context.go('/d1/long_start/step3/validation/finish'),
+              onPressed: () => context.go('/profile/long_start/step3/validation/finish'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.red.shade500,
                 foregroundColor: Colors.white,

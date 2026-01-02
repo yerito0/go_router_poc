@@ -16,7 +16,7 @@ class DynamicFlowRoute extends GoRoute {
           },
         );
 
-  static const fullPath = '/favorites';
+  static const fullPath = '/dynamic';
   static String get route => fullPath;
 
   static Future<void> open(BuildContext context) async {

@@ -113,7 +113,7 @@ class ScreenC2_Generic extends StatelessWidget {
             const SizedBox(height: 40),
 
             ElevatedButton.icon(
-              onPressed: () => context.go('/c1/$flowId/details'),
+              onPressed: () => context.go('/favorites/$flowId/details'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: buttonColor,
                 foregroundColor: Colors.white,
